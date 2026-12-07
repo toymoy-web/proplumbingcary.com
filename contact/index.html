@@ -95,7 +95,7 @@
 <h3>Need Service Today?</h3>
 <p>Calling is faster than email for anything urgent.</p>
 <a class="btn" href="tel:+18134715608">☎ (813) 471-5608</a>
-<ul><li>24/7 emergency line</li><li>Upfront pricing</li><li>Same-day availability</li></ul>
+<ul><li>24/7 emergency line</li><li>Same-day availability</li></ul>
 </aside>
 </div></section>
 <section class="sec soft"><div class="wrap">
@@ -147,23 +147,23 @@
 </footer>
 <script>
 (function(){
-  var hb=document.getElementById('hamburgerBtn'),
-      drawer=document.getElementById('mobDrawer'),
-      overlay=document.getElementById('drawerOverlay'),
-      closeBtn=document.getElementById('drawerCloseBtn');
-  function openDrawer(){
-    drawer.classList.add('open'); overlay.classList.add('open');
-    hb.setAttribute('aria-expanded','true');
-    document.documentElement.style.overflow='hidden';
-  }
-  function closeDrawer(){
-    drawer.classList.remove('open'); overlay.classList.remove('open');
-    hb.setAttribute('aria-expanded','false');
-    document.documentElement.style.overflow='';
-  }
-  hb.addEventListener('click', openDrawer);
-  closeBtn.addEventListener('click', closeDrawer);
-  overlay.addEventListener('click', closeDrawer);
+ var hb=document.getElementById('hamburgerBtn'),
+ drawer=document.getElementById('mobDrawer'),
+ overlay=document.getElementById('drawerOverlay'),
+ closeBtn=document.getElementById('drawerCloseBtn');
+ function openDrawer(){
+ drawer.classList.add('open'); overlay.classList.add('open');
+ hb.setAttribute('aria-expanded','true');
+ document.documentElement.style.overflow='hidden';
+ }
+ function closeDrawer(){
+ drawer.classList.remove('open'); overlay.classList.remove('open');
+ hb.setAttribute('aria-expanded','false');
+ document.documentElement.style.overflow='';
+ }
+ hb.addEventListener('click', openDrawer);
+ closeBtn.addEventListener('click', closeDrawer);
+ overlay.addEventListener('click', closeDrawer);
 })();
 </script>
 </body>

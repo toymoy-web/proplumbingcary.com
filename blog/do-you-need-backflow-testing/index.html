@@ -172,23 +172,23 @@
 </footer>
 <script>
 (function(){
-  var hb=document.getElementById('hamburgerBtn'),
-      drawer=document.getElementById('mobDrawer'),
-      overlay=document.getElementById('drawerOverlay'),
-      closeBtn=document.getElementById('drawerCloseBtn');
-  function openDrawer(){
-    drawer.classList.add('open'); overlay.classList.add('open');
-    hb.setAttribute('aria-expanded','true');
-    document.documentElement.style.overflow='hidden';
-  }
-  function closeDrawer(){
-    drawer.classList.remove('open'); overlay.classList.remove('open');
-    hb.setAttribute('aria-expanded','false');
-    document.documentElement.style.overflow='';
-  }
-  hb.addEventListener('click', openDrawer);
-  closeBtn.addEventListener('click', closeDrawer);
-  overlay.addEventListener('click', closeDrawer);
+ var hb=document.getElementById('hamburgerBtn'),
+ drawer=document.getElementById('mobDrawer'),
+ overlay=document.getElementById('drawerOverlay'),
+ closeBtn=document.getElementById('drawerCloseBtn');
+ function openDrawer(){
+ drawer.classList.add('open'); overlay.classList.add('open');
+ hb.setAttribute('aria-expanded','true');
+ document.documentElement.style.overflow='hidden';
+ }
+ function closeDrawer(){
+ drawer.classList.remove('open'); overlay.classList.remove('open');
+ hb.setAttribute('aria-expanded','false');
+ document.documentElement.style.overflow='';
+ }
+ hb.addEventListener('click', openDrawer);
+ closeBtn.addEventListener('click', closeDrawer);
+ overlay.addEventListener('click', closeDrawer);
 })();
 </script>
 </body>

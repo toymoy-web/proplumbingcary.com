@@ -41,6 +41,11 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 .leadsmart-intake > :last-child { margin-block-end: 0; }
 </style>
 
+<style id="early-dispatch-contained-layout">
+[data-dispatch-previous].sec {padding-block-end:0}
+[data-dispatch-next].sec {padding-block-start:clamp(1.25rem,2.1vw,1.8rem)}
+[data-dispatch-previous] #body-dispatch {max-inline-size:100%;margin-inline:0;margin-block:clamp(1.15rem,1.85vw,1.55rem) 0}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -99,16 +104,18 @@ p.service-hero-intake { margin-block: .625rem .75rem; max-inline-size: 62ch; }
 <div class="herocall"><div class="lbl">Talk to a plumber</div><div class="num">(813) 471-5608</div><a class="btn" href="tel:+18134715608">Call Now</a></div>
 </div></div>
 
-<section class="sec leadsmart-band"><div class="wrap">
+<section class="sec leadsmart-band" data-dispatch-previous><div class="wrap">
 <section class="leadsmart-intake" id="leadsmart-intake-g0" aria-labelledby="leadsmart-intake-g0-title">
 <h2 id="leadsmart-intake-g0-title">Garbage disposal troubleshooting and removal</h2>
 <p>If the disposal hums, jams, leaks, smells bad or will not turn on, say which symptom came first. Mention if sink water also backs up, since a drain clog can look like a disposal fault. For repair, installation, replacement or removal, describe what is under the sink without reaching into the unit.</p>
 <p>InSinkErator and Moen are examples of disposal brands. Give the brand if the label is visible and tell us whether the sink backs up while the disposal is off. That can help distinguish the disposal from the drain.</p>
 </section>
-</div></section>
 
 <section class="body-dispatch" id="body-dispatch" aria-label="Talk to dispatch" data-body-page="service"><div class="body-dispatch-copy"><strong class="body-dispatch-label">Disposal stuck or leaking?</strong><p class="body-dispatch-text">Tell us if it hums, leaks or backs up while the motor is off.</p></div><a class="body-dispatch-call" href="tel:+18134715608">Call (813) 471-5608</a></section>
-<section class="sec"><div class="wrap twocol">
+</div></section>
+
+
+<section class="sec" data-dispatch-next><div class="wrap twocol">
 <div>
 <div class="kick">Local Cause</div><h2 class="h32">Why Disposals Jam Or Stop Working</h2>
 <p>A disposal that hums but doesn't spin usually has a jammed impeller, often from something hard or fibrous caught inside. A unit that doesn't respond at all is more likely a tripped reset button or an electrical issue rather than a mechanical jam.</p>

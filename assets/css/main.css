@@ -288,3 +288,6 @@ footer .foot-bottom{max-width:1180px;margin:30px auto 0;padding:18px 24px 0;bord
 .resbox .res p{font-size:.95rem;line-height:1.55;margin:0}
 .resbox .resnote{font-size:.9rem;opacity:.85}
 @media(max-width:768px){.resbox .resgrid{grid-template-columns:1fr}}
+
+/* keep tables on the problem pages inside the screen on phones */
+@media (max-width:768px){table.np-fit{min-width:0 !important;width:100% !important;table-layout:auto}table.np-fit th,table.np-fit td{overflow-wrap:anywhere;word-break:normal}}
